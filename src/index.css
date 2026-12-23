@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Editorial Aesthetic Colors */
+  --color-brand-cream: #f5f2ed;
+  --color-brand-pitch: #1a1a1a;
+  --color-brand-gold: #b89150;
+
+  --color-gold-50: #fbf9f6;
+  --color-gold-100: #f5f2ed;
+  --color-gold-200: #e5d8c1;
+  --color-gold-300: #d4c09c;
+  --color-gold-400: #b89150;
+  --color-gold-550: #b89150;
+  --color-gold-500: #b89150;
+  --color-gold-600: #9e7536;
+  --color-gold-700: #7d5721;
+
+  --animate-spin-slow: spin 16s linear infinite;
+}
+
+/* Custom sewing-line dividers */
+.sewing-line {
+  background-image: repeating-linear-gradient(90deg, currentColor, currentColor 4px, transparent 4px, transparent 10px);
+  height: 1px;
+  width: 100%;
+}
+
+.sewing-line-vertical {
+  background-image: repeating-linear-gradient(0deg, currentColor, currentColor 4px, transparent 4px, transparent 10px);
+  width: 1px;
+  height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Keep below-the-fold sections cheap to paint during initial load */
+#o-nas,
+#uslugi,
+#proces,
+#portfolio,
+#opinie,
+#rezerwacja {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 700px;
+}
+
+/* Luxury focus & focus rings */
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--color-gold-400);
+  box-shadow: 0 0 0 1px var(--color-gold-200);
+}

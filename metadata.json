@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Igła & Nitka",
+  "description": "Ekskluzywne rzemieślnicze atelier krawieckie. Szycie miarowe bespoke, poprawki premium i krawiectwo miarowe w duchu quiet luxury.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

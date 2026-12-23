@@ -1,11 +1,28 @@
-<div align="center">
+# Atelier Igła & Nitka
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Strona rzemieślniczego atelier krawieckiego zbudowana w React, Vite i Tailwind CSS.
 
-  <h1>Built with AI Studio</h2>
+## Wdrożenie na GitHub Pages
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Projekt jest gotowy do automatycznej publikacji na GitHub Pages:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. Wypchnij pliki repozytorium na gałąź `main` (lub `master`) na GitHubie.
+2. W ustawieniach repozytorium przejdź do **Settings → Pages**.
+3. W sekcji **Build and deployment** wybierz **Source: GitHub Actions**.
+4. Workflow `.github/workflows/deploy.yml` automatycznie zbuduje aplikację i opublikuje ją pod adresem `https://<twoj-login>.github.io/<nazwa-repozytorium>/`.
 
-</div>
+## Lokalny start
+
+```bash
+npm install
+npm run dev
+```
+
+## Budowanie produkcyjne
+
+```bash
+npm run build
+npm run preview
+```
+
+Panel właściciela dostępny jest pod adresem z hash `#admin` (np. `/#admin`) lub przyciskiem **Panel Właściciela** w stopce strony.
